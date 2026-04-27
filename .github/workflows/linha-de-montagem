@@ -1,0 +1,21 @@
+nome: Minha Primeira Linha de Montagem
+
+on:
+push:
+branches: [main]
+
+jobs:
+build-e-testes:
+runs-on: ubuntu-lasted
+
+-name: 1. pegar o chassi do carro
+(código-fonte)
+uses: actions/checkout@v3
+
+-name : 2. Estação de buld (montagem)
+run: echo "construindo o projeto...
+verificando se todas as peças se encaixar!
+
+-nome: 3. estação de teste (controle de qualidade)
+run: echo "Rodando os teste automatizados
+...verificando se a porta  abre e fecha!"
